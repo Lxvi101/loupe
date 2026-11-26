@@ -70,8 +70,11 @@ enum Slots {
             Log.debug("stopping the \(old) host (least recently used)")
             stop(slot.host(old))
         }
-        let deadline = now() + 60
-        let patience: [Double] = [10, 20, 30]
+        // A simulator's first launch after a boot or an install can take 20 s
+        // or more (dyld cache, accessibility bundles); restarting it at 10 s
+        // only starts the wait over, so the simulator gets longer patience.
+        let deadline = now() + (slot.isSim ? 150 : 60)
+        let patience: [Double] = slot.isSim ? [40, 45, 60] : [10, 20, 30]
         var restarts = 0
         var started = 0.0
         var pid: pid_t = 0
