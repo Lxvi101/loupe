@@ -1,0 +1,10 @@
+{
+  "appTarget" : "LoupeDemo",
+  "device" : "iphone",
+  "fixtures" : "Loupe/Fixtures.swift",
+  "project" : "LoupeDemo.xcodeproj",
+  "scheme" : "LoupeDemo",
+  "sourceDirs" : [
+    "LoupeDemo"
+  ]
+}

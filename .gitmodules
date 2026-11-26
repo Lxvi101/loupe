@@ -1,0 +1,33 @@
+[submodule "vendor/simless"]
+	path = vendor/simless
+	url = https://github.com/abacusai/simless.git
+[submodule "vendor/InjectionNext"]
+	path = vendor/InjectionNext
+	url = https://github.com/johnno1962/InjectionNext.git
+[submodule "vendor/HotReloading"]
+	path = vendor/HotReloading
+	url = https://github.com/johnno1962/HotReloading.git
+[submodule "vendor/Inject"]
+	path = vendor/Inject
+	url = https://github.com/krzysztofzablocki/Inject.git
+[submodule "vendor/Kiln"]
+	path = vendor/Kiln
+	url = https://github.com/haplollc/Kiln.git
+[submodule "vendor/swiftui-render"]
+	path = vendor/swiftui-render
+	url = https://github.com/olliewagner/swiftui-render.git
+[submodule "vendor/SimRun"]
+	path = vendor/SimRun
+	url = https://github.com/unixzii/SimRun.git
+[submodule "vendor/baguette"]
+	path = vendor/baguette
+	url = https://github.com/tddworks/baguette.git
+[submodule "vendor/serve-sim"]
+	path = vendor/serve-sim
+	url = https://github.com/EvanBacon/serve-sim.git
+[submodule "vendor/MobileBuildMCP"]
+	path = vendor/MobileBuildMCP
+	url = https://github.com/getsentry/MobileBuildMCP.git
+[submodule "vendor/agent-device"]
+	path = vendor/agent-device
+	url = https://github.com/callstack/agent-device.git

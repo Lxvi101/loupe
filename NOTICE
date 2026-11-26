@@ -1,0 +1,34 @@
+loupe
+Copyright 2026 loupe contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes software derived from simless
+(https://github.com/abacusai/simless), Copyright 2026 Abacus.AI, Inc.,
+licensed under the Apache License, Version 2.0. The CLI (Sources/loupe), the
+injected runtime (Runtime/), the tests (Tests/) and the demo app
+(Examples/LoupeDemo) are forked from simless 0.7.4 (commit c827034) and
+modified; each forked file keeps its original copyright line and carries a
+"Modifications Copyright 2026 loupe contributors" line. Runtime/RenderHost.swift
+is ported from simless's SimlessKit.swift (MIT No Attribution).
+docs/engine-notes.md lists what changed.
+
+Other projects loupe studied are referenced as git submodules under vendor/.
+Their code is not redistributed in loupe's own sources; each keeps its own
+license in its submodule:
+
+  vendor/simless         Apache-2.0  Copyright 2026 Abacus.AI, Inc.
+  vendor/baguette        Apache-2.0  (see vendor/baguette/LICENSE)
+  vendor/serve-sim       Apache-2.0  (see vendor/serve-sim/LICENSE)
+  vendor/HotReloading    MIT         Copyright (c) 2021 John Holdsworth
+  vendor/InjectionNext   MIT         Copyright (c) 2024 John Holdsworth
+  vendor/Inject          MIT         Copyright (c) 2021 Krzysztof Zabłocki
+  vendor/Kiln            MIT         Copyright (c) 2026 Haplo LLC
+  vendor/MobileBuildMCP  MIT         Copyright (c) 2025 Cameron Cooke
+  vendor/SimRun          MIT         Copyright (c) 2026 Cyandev
+  vendor/agent-device    MIT         Copyright (c) 2026 Callstack
+  vendor/swiftui-render  MIT         Copyright (c) 2026 swiftui-render contributors
+
+simless credits KIF (https://github.com/kif-framework/KIF) for the approach
+of enabling in-process accessibility automation (_AXSSetAutomationEnabled);
+loupe keeps that approach. No KIF code is included.
